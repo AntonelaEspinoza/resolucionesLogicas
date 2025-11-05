@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas de Pedidos Modular</title>
+</head>
+
+<body>
+    
+    <h1> Pedidpo de Productosn (4 items fijos)</h1>
+    <p> Ingresa la cantidad deseada para cada producto. El precio base estaa fijo en la logica.</p>
+
+    <form id="Formulario-pedido">
+    
+        <thead>
+            <tr>
+                 <td>Café premium (ID: c01)</td>
+                 <td>$ 8.50</td>
+                 <td><input type="number" id="number" id="cantidad-c01" value="0" min="0"></td>
+            </tr>
+            <tr>
+                 <td> Té Verde (ID: T02)</td>
+                 <td>$ 5.00</TD>
+                <td><input type="number" id="cantidad-T02" value="0" min="0"></td>
+            </tr>
+            <tr>
+                <td>Cacao en Polvo (ID: P03)</td>
+                <td>$ 12.75</td>
+                <td><input type="number" id="cantidad-P03" value="0" min="0"></td>
+            </tr>
+            <tr>
+                <td>Miel Pura (ID: M04)</td>
+                <td>$ 9.20</td>
+                <td><input type="number" id="cantidad-M04" value="0" min="0"></td>
+            </tr>
+            <tbody>
+         <table>
+        <br>
+        <button type="button" onclick="procesarPedido()"></button>
+               Calcular total y procesar
+        <button>
+       </form>
+       
+       <hr>
+       <h2>Resumen del pedido</h2>
+       <p id="resumen-final">Inicie el calculo del pedido. . . </p>
+
+       <script src="logica_pedido.js"></script>
+</body>
+</html>

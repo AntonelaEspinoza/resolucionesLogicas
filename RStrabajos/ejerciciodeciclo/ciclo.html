@@ -1,0 +1,29 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de funciones en JS</title>
+</head>
+<body>
+    <h1>Ejemplo de funciones en JS</h1>
+
+    <p id="resultado_saludo">Esperando saludo. . .</p>
+    <hr>
+
+    <h2>Resultado de Puntacion:</h2>
+    <p id="resultado_puntacion">El calculo aparecera aqui</p>
+    <script src="ciclo.js"></script>
+    <script>
+
+    // 1. LLAMADA a la funcion calcularPuntacion (Devuelve un valor)
+    // Se le envian los ARGUMENTOS: 15 y 4
+    let total = calcularPuntacionFinal(15, 4);
+    document.getElementById("resultado_puntacion").textContent = "Tu puntuacion final es: " + total + " puntos.";
+
+
+    //2. LLAMADA a la funcion mostrarSaludo (realiza una accion)
+    // Ejecutar la funcion directamente para modificar el HTML
+    mostrarSaludo("Sofia");  
+
+    </script>
+
+</body>
